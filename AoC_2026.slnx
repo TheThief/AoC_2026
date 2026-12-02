@@ -1,8 +1,10 @@
-<Solution>
+﻿<Solution>
   <Configurations>
     <Platform Name="x64" />
   </Configurations>
   <Project Path="common/AoC_2026_Common.vcxproj" Id="5a9710fb-5176-4d33-af7f-bdbc0fb53dd8" />
   <Project Path="AoC_2026_Day1/AoC_2026_Day1.vcxproj" Id="fdbd6736-c31f-4eb8-a06c-a0d23475647c" />
   <Project Path="AoC_2026_Day1_Test/AoC_2026_Day1_Test.vcxproj" Id="d3a3b23a-a355-42e4-ac99-bcdbe385d40d" />
+  <Project Path="AoC_2026_Day2/AoC_2026_Day2.vcxproj" Id="fd26497a-f917-4816-af35-4e51b1376ebe" />
+  <Project Path="AoC_2026_Day2_Test/AoC_2026_Day2_Test.vcxproj" Id="1f588ec1-676d-42e2-8e46-512aebcd26e9" />
 </Solution>
