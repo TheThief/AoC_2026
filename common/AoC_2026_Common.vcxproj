@@ -72,6 +72,7 @@
     </ClCompile>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="adaptive_duration.h" />
     <ClInclude Include="delimitered.h" />
     <ClInclude Include="digit.h" />
     <ClInclude Include="mathutils.h" />

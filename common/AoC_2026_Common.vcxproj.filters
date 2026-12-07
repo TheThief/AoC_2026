@@ -42,5 +42,8 @@
     <ClInclude Include="unwrap.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="adaptive_duration.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

@@ -3,6 +3,7 @@
 #include <Windows.h>
 
 #include "AoC_2026_Day4.h"
+#include "common/adaptive_duration.h"
 
 using namespace aoc2026::day4;
 
@@ -18,13 +19,13 @@ int main()
 		const auto start = std::chrono::high_resolution_clock::now();
 		const auto part1_result = part1(input);
 		const auto stop = std::chrono::high_resolution_clock::now();
-		std::cout << "Part 1: " << part1_result << " in " << std::chrono::duration<float, std::micro>(stop - start).count() << "μs" << std::endl;
+		std::println("Part 1: {} in {}", part1_result, adaptive_duration{stop - start});
 	}
 
 	{
 		const auto start = std::chrono::high_resolution_clock::now();
 		const auto part2_result = part2(input);
 		const auto stop = std::chrono::high_resolution_clock::now();
-		std::cout << "Part 2: " << part2_result << " in " << std::chrono::duration<float, std::micro>(stop - start).count() << "μs" << std::endl;
+		std::println("Part 2: {} in {}", part2_result, adaptive_duration{stop - start});
 	}
 }
