@@ -2,6 +2,18 @@
 
 import std;
 
+template<typename R, typename T>
+concept range_of = std::ranges::range<R> && std::same_as<std::ranges::range_value_t<R>, T>;
+
+template<typename R, typename T>
+concept forward_range_of = std::ranges::forward_range<R> && range_of<R, T>;
+
+template<typename R, typename T>
+concept random_access_range_of = std::ranges::random_access_range<R> && range_of<R, T>;
+
+template<typename R, typename T>
+concept contiguous_range_of = std::ranges::contiguous_range<R> && range_of<R, T>;
+
 template<std::ranges::input_range Rng, typename F, typename P = std::identity>
 	requires std::indirect_unary_predicate<F, std::projected<std::ranges::iterator_t<Rng>, P>>
 auto find_val_if(Rng&& rng, F pred, P proj = P{})
