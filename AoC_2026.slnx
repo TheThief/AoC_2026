@@ -1,4 +1,4 @@
-﻿<Solution>
+<Solution>
   <Configurations>
     <Platform Name="x64" />
   </Configurations>
@@ -11,4 +11,6 @@
   <Project Path="AoC_2026_Day3_Test/AoC_2026_Day3_Test.vcxproj" Id="194d754d-2dc7-40b7-aa9b-5031758cf790" />
   <Project Path="AoC_2026_Day4/AoC_2026_Day4.vcxproj" Id="74fecce3-fc0c-46cc-8c62-142844bf4141" />
   <Project Path="AoC_2026_Day4_Test/AoC_2026_Day4_Test.vcxproj" Id="a2870afc-0c99-41ac-8419-6c5e90a30b0c" />
+  <Project Path="AoC_2026_Day5/AoC_2026_Day5.vcxproj" Id="94eaffac-d40c-466d-b99c-a9390d30f668" />
+  <Project Path="AoC_2026_Day5_Test/AoC_2026_Day5_Test.vcxproj" Id="fb600151-6c0e-4b8b-a700-8c25b8f5467f" />
 </Solution>
